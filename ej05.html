@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <form onsubmit="return validar()">
+        <input type="text" id="nombre" placeholder="Nombre"><br><br>
+        <input type="email" id="correo" placeholder="Correo"><br><br>
+        <input type="password" id="pass" placeholder="Contraseña"><br><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <script>
+        function validar() {
+            if (
+                document.getElementById("nombre").value == "" ||
+                document.getElementById("correo").value == "" ||
+                document.getElementById("pass").value == ""
+            ) {
+                alert("Complete todos los campos");
+                return false;
+            }
+            return true;
+        }
+    </script>
+
+</body>
+
+</html>

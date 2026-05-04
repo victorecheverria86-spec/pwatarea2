@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <img id="img" width="300">
+
+    <script>
+        let imagenes = [
+            "https://via.placeholder.com/300",
+            "https://via.placeholder.com/300/ff0000",
+            "https://via.placeholder.com/300/00ff00"
+        ];
+
+        let i = 0;
+
+        function cambiar() {
+            document.getElementById("img").src = imagenes[i];
+            i = (i + 1) % imagenes.length;
+        }
+
+        setInterval(cambiar, 2000);
+    </script>
+
+</body>
+
+</html>

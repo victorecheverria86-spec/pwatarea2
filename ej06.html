@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <input id="tarea">
+    <button onclick="agregar()">Agregar</button>
+
+    <ul id="lista"></ul>
+
+    <script>
+        function agregar() {
+            let li = document.createElement("li");
+            li.innerHTML = document.getElementById("tarea").value;
+
+            li.onclick = function () {
+                this.remove();
+            }
+
+            document.getElementById("lista").appendChild(li);
+        }
+    </script>
+
+</body>
+
+</html>
